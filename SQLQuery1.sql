@@ -1,0 +1,5 @@
+CREATE DATABASE ERD_Project;
+GO
+
+USE ERD_Project;
+GO
